@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Russel Luna Navarro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div id="cv-content">
+        <header>
+            <div class="container">
+                <img src="https://placehold.co/150x150/2c3e50/ecf0f1?text=RLN" alt="Foto de perfil" class="profile-img">
+                <h1>Russel Luna Navarro</h1>
+                <p>Estudiante Ingeniería de Sistemas</p>
+            </div>
+        </header>
+        
+        <div class="container">
+            <section id="personal">
+                <h2><i class="fas fa-user section-icon"></i>Información Personal</h2>
+                <div class="personal-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>lnr3006112@est.univalle.edu</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+591 78662726</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Sucre, Bolivia</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="objective">
+                <h2><i class="fas fa-bullseye section-icon"></i>Objetivo Profesional y/o Resumen</h2>
+                <p>Soy estudiante de Ingeniería de Sistemas cursando el 4to semestre, con gran interés en el desarrollo de software, bases de datos y nuevas tecnologías. Mi objetivo es continuar fortaleciendo mis conocimientos académicos y adquirir experiencia práctica que me permita aplicar lo aprendido en proyectos reales. Busco oportunidades que me ayuden a crecer profesionalmente, aportar con soluciones innovadoras y desarrollarme en el ámbito tecnológico.</p>
+            </section>
+            
+            <section id="experience">
+                <h2><i class="fas fa-briefcase section-icon"></i>Experiencia Laboral</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="date">2025 - Presente</div>
+                        <h3>Puesto de Trabajo</h3>
+                        <p>.........</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">2025 - 2025</div>
+                        <h3>Puesto Anterior</h3>
+                        <p>.........</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="education">
+                <h2><i class="fas fa-graduation-cap section-icon"></i>Educación</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="date">2023</div>
+                        <h3>Título Bachiller</h3>
+                        <p>Colegio Aleman</p>
+                        <p>Colegio Simon Rodriguez: 1ero de primaria-3ero de secundaria | Colegio Aleman: 4to de secundaria-6to de secundaria.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">2024 -- ?</div>
+                        <h3>Estudiante</h3>
+                        <p>Universidad Privada del Valle</p>
+                        <p>Estudiante de Ingenieria de Sistemas</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="skills">
+                <h2><i class="fas fa-tools section-icon"></i>Habilidades</h2>
+                <div class="skills-container">
+                    <div class="skill">
+                        <div class="skill-name">
+                            <span>Desarrollo Web</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">
+                            <span>Manejo de Bases de Datos (SQL Server)</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">
+                            <span>Algoritmos y Lógica de Programación</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="certifications">
+                <h2><i class="fas fa-certificate section-icon"></i>Certificaciones y Cursos</h2>
+                <div class="certifications">
+                    <div class="certification">
+                        <h3>Get Connected</h3>
+                        <p>Cisco Networking Academy - 2024</p>
+                    </div>
+                    <div class="certification">
+                        <h3>Fundamentos de Python 1</h3>
+                        <p>Cisco Networking Academy - 2024</p>
+                    </div>
+                    <div class="certification">
+                        <h3>Python Esssentials 1</h3>
+                        <p>Cisco Networking Academy - 2024</p>
+                    </div>
+                    <div class="certification">
+                        <h3>Database Design</h3>
+                        <p>Oracle Academy - 2025</p>
+                    </div>
+                    <div class="certification">
+                        <h3>Java Foundations</h3>
+                        <p>Oracle Academy - 2025</p>
+                    </div>
+                    <div class="certification">
+                        <h3>Database Foundations</h3>
+                        <p>Oracle Academy - 2024</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="languages">
+                <h2><i class="fas fa-language section-icon"></i>Idiomas</h2>
+                <div class="languages">
+                    <div class="language">
+                        <h3>Español</h3>
+                        <p>Nativo</p>
+                    </div>
+                    <div class="language">
+                        <h3>Inglés</h3>
+                        <p>Basico (A2)</p>
+                    </div>
+                    <div class="language">
+                        <h3>Quechua</h3>
+                        <p>Avanzado (B2)</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="references">
+                <h2><i class="fas fa-star section-icon"></i>Referencias</h2>
+                <div class="references">
+                    <div class="reference">
+                        <h3>Nombre de Referencia 1</h3>
+                        <p>Puesto, Empresa</p>
+                        <p>Email: referencia1@email.com</p>
+                        <p>Teléfono: +591 78683818</p>
+                    </div>
+                    <div class="reference">
+                        <h3>Nombre de Referencia 2</h3>
+                        <p>Puesto, Empresa</p>
+                        <p>Email: referencia2@email.com</p>
+                        <p>Teléfono: +591 78284352</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>&copy; Russel Luna Navarro.</p>
+        </footer>
+    </div>
+    <div class="button-container">
+        <button class="btn-download" id="download-pdf">
+            <i class="fas fa-download"></i> Generar PDF
+        </button>
+    </div>
+
+    <script>
+        document.getElementById('download-pdf').addEventListener('click', function() {
+            // Crear un clon del contenido para modificar estilos para PDF
+            const content = document.getElementById('cv-content');
+            // Obtener el botón para ocultarlo temporalmente
+            const button = document.querySelector('.button-container');
+            button.style.display = 'none';
+            // Configuración de html2pdf
+            const opt = {
+                margin: [10, 10, 10, 10],
+                filename: 'Hoja_de_Vida_Russel_Luna_Navarro.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { 
+                    scale: 2,
+                    useCORS: true,
+                    logging: false,
+                    backgroundColor: '#FFFFFF'
+                },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+                pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
+            };
+            html2pdf().set(opt).from(content).save().then(() => {
+                button.style.display = 'block';
+            });
+        });
+    </script>
+</body>
+</html>
